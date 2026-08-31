@@ -4,7 +4,6 @@
 
 **Native C++ AutoRun Malware Protection for Windows**
 
-![Version](https://img.shields.io/badge/version-2.7.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20Vista%2F7%2F8%2F10%2F11-informational)
 ![Size](https://img.shields.io/badge/size-%3C1MB-success)
 ![License](https://img.shields.io/badge/license-Free%20(Non--Commercial)-yellow)
