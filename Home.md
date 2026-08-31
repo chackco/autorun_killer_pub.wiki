@@ -8,7 +8,7 @@ CPE17 Autorun Killer is a lightweight, native C++ Windows utility (under 1MB) de
 
 It also includes system-repair tools for infected machines and a **Clipboard Shield** feature protecting against modern "Fake CAPTCHA / ClickFix" clipboard-hijacking attacks.
 
-📦 **[Download Latest Version](https://github.com/chackco/autorun_killer_pub/release)**
+📦 **[Download Latest Version](https://github.com/chackco/autorun_killer_pub/releases)**
 
 ---
 
