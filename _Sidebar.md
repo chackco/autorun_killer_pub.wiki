@@ -25,4 +25,4 @@
 
 ---
 
-📦 [Download Latest](https://github.com/chackco/autorun_killer_pub/raw/refs/heads/main/CPE17AutorunKiller_2.7.0.202608212020.exe)
+📦 [Download Latest](https://github.com/chackco/autorun_killer_pub/releases)
